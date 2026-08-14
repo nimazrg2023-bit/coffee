@@ -12,7 +12,7 @@ import Formm from "./Form";
 function App() {
   return (
     <>
-      <div className="size-full flex flex-col justify-center items-center bg-[#F6F5F0] ">
+      <div className="size-full h-300 flex flex-col  items-center bg-[#F6F5F0] ">
         <Layout>
           <Routes>
             <Route index element={<Home />} />

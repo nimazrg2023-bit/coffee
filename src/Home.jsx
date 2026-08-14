@@ -1,8 +1,12 @@
+import Card1 from "./Card1"
+import Card2 from "./Card2"
 import Header from "./Header"
 
 function Home() {
-    return(
+    return (
         <>
+            <Card1 />
+            <Card2 />
         </>
     )
 }
