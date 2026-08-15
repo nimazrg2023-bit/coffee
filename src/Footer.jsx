@@ -26,7 +26,7 @@ function Footer() {
                     <img className="w-13" src="/Background (2).png" alt="" />
                 </div>
             </div>
-            <hr className="w-85/100 h-[2px] bg-[#525252]" />
+            <hr className="w-85/100 h-[1px] bg-[#525252] border-none" />
             <div className="w-73/100 flex justify-between">
                 <div className="flex gap-1">
                     <img src="/Link.png" alt="" className="size-10" />
@@ -43,7 +43,9 @@ function Footer() {
                 </NavLink>
             </div>
             <div className="w-full items-center flex  justify-center relative bottom-8">
-                <button className="bg-[#FFFFFF] rounded-full p-2 size-10 flex justify-center items-center relative right-100 mt-7">
+                <button onClick={()=>{
+                    window.scrollTo({ top: 0, behavior: "smooth"})
+                }} className="bg-[#FFFFFF] rounded-full  p-2 size-10 flex justify-center items-center fixed bottom-5 left-5 mt-7">
                     <img src="/Vector (7).svg" alt="" />
                 </button>
                 <img src="/etebar.png" alt="" className="w-13 relative right-75" />
