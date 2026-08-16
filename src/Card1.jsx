@@ -1,4 +1,10 @@
 function Card1() {
+    const info = [
+        { id: 1, name: "اکسسوری", number: "+۱۰۰" },
+        { id: 2, name: "شعبه", number: "+۳" },
+        { id: 3, name: "مشتری راضی", number: "+۱۰۰۰" },
+        { id: 4, name: "نوع قهوه", number: "+۱۰۰" }
+    ]
     return (
         <div className="w-full min-h-screen flex flex-col items-center bg-[#F6F5F0] ">
             <div className="flex flex-col items-center justify-between w-full gap-5">
@@ -12,27 +18,13 @@ function Card1() {
                 <div className="relative w-full bg-none flex justify-center items-center">
                     <img src="/image.png" alt="" className="absolute w-6/10 z-5 bg-[#E2DFD5] mt-10 rounded-[100px] " />
                 </div>
-                <div className="relative bg-none z-6  flex justify-center w-6/10 bottom-8  ">
-                    <div className="flex justify-center gap-15 items-center w-40/100">
-                        <div className="flex flex-col items-center justify-center">
-                            <h1 className="font-bold text-7xl text-[#4F2C19]">+۱۰۰</h1>
-                            <p className="text-2xl font-medium">اکسسوری</p>
+                <div className="relative bg-none z-6  flex justify-around w-6/10 bottom-8  ">
+                    {info.map((item, index) => (
+                        <div key={index} className="flex flex-col items-center justify-center">
+                            <h1 className="font-bold text-7xl text-[#4F2C19]">{item.number}</h1>
+                            <p className="text-2xl font-medium">{item.name}</p>
                         </div>
-                        <div>
-                            <h1 className="font-bold text-7xl text-[#4F2C19]" >+۳</h1>
-                            <p className="text-2xl font-medium">شعبه</p>
-                        </div>
-                    </div>
-                    <div className="flex justify-center gap-15 items-center w-5/10">
-                        <div className="flex flex-col items-center justify-center">
-                            <h1 className="font-bold text-7xl text-[#4F2C19]">+۱۰۰۰</h1>
-                            <p className="text-2xl font-medium">مشتری راضی</p>
-                        </div>
-                        <div>
-                            <h1 className="font-bold text-7xl text-[#4F2C19]">+۱۰۰</h1>
-                            <p className="text-2xl font-medium">نوع قهوه</p>
-                        </div>
-                    </div>
+                    ))}
                 </div>
             </div>
         </div>

@@ -1,5 +1,13 @@
 function Card2() {
-    return(
+    const Category = [
+        { name: "اکسسوری", img: "/image2.jpg" },
+        { name: "سیروپ", img: "/image3.jpg" },
+        { name: "دریپ بک", img: "/image4.jpg" },
+        { name: "پودریجات", img: "/image5.png" },
+        { name: "دانه قهوه", img: "/image6.png" }
+
+    ]
+    return (
         <div className="relative top-30 flex flex-col justify-center items-center bg-[#F6F5F0] w-full ">
             <div className="flex flex-col justify-center items-center">
                 <img src="/Group 1.svg" alt="" className="size-15 relative bottom-5" />
@@ -8,26 +16,12 @@ function Card2() {
                 <p className="font-bold">بهترین و باکیفیت ترین برند ها ، چون شما لایق بهترین ها هستید</p>
             </div>
             <div className="flex w-7/10 gap-5 relative top-10 ">
-                <div className="bg-[#E2DFD5] rounded-4xl w-30/100 h-17 flex justify-center gap-2 items-center">
-                    <p className="font-bold text-3xl">اکسسوری</p>
-                    <img src="/image2.jpg" className="rounded-full size-10" alt="" />
-                </div>
-                <div className="bg-[#E2DFD5] rounded-4xl w-30/100 h-17 flex justify-center gap-2 items-center">
-                    <p className="font-bold text-3xl">سیروپ</p>
-                    <img src="/image3.jpg" className="rounded-full size-10" alt="" />
-                </div>
-                <div className="bg-[#E2DFD5] rounded-4xl w-30/100 h-17 flex justify-center gap-2 items-center">
-                    <p className="font-bold text-3xl">دریپ بک</p>
-                    <img src="/image4.jpg" className="rounded-full size-10" alt="" />
-                </div>
-                <div className="bg-[#E2DFD5] rounded-4xl w-30/100 h-17 flex justify-center gap-2 items-center">
-                    <p className="font-bold text-3xl">پودریجات</p>
-                    <img src="/image5.png" className="rounded-full size-10" alt="" />
-                </div>
-                <div className="bg-[#E2DFD5] rounded-4xl w-30/100 h-17 flex justify-center gap-2 items-center">
-                    <p className="font-bold text-3xl">دانه قهوه</p>
-                    <img src="/image6.png" className="rounded-full size-10" alt="" />
-                </div>
+                {Category.map((item, index) => (
+                    <div key={index} className="bg-[#E2DFD5] rounded-4xl w-30/100 h-17 flex justify-center gap-2 items-center">
+                        <p className="font-bold text-3xl">{item.name}</p>
+                        <img src={item.img} className="rounded-full size-10" alt="" />
+                    </div>
+                ))}
             </div>
         </div>
     )
