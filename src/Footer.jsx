@@ -7,8 +7,8 @@ function Footer() {
         { title: "تلفن تماس", main: "۰۹۱۲۱۲۳۴۵۶۷۸", img: "/Background (2).png" }
     ]
     return (
-        <div className="relative flex flex-col justify-center items-center  top-120 bg-[#333333] w-full gap-13 ">
-            <div className="flex w-7/10 justify-between mt-7">
+        <div className="relative flex flex-col justify-center items-center max-sm:top-46  top-120 bg-[#333333] w-full gap-13 ">
+            <div className="flex w-7/10 justify-between max-sm:flex-col max-sm:gap-10 max-sm:items-end mt-7">
                 {Address.map((item, index) => (
                     <div key={index} className="flex justify-center items-center gap-2 ">
                         <div className="flex flex-col items-end">
@@ -20,7 +20,7 @@ function Footer() {
                 ))}
             </div>
             <hr className="w-85/100 h-[1px] bg-[#525252] border-none" />
-            <div className="w-73/100 flex justify-between">
+            <div className="w-73/100 flex max-sm:flex-col-reverse max-sm:items-center gap-10 justify-between">
                 <div className="flex gap-1">
                     <img src="/Link.png" alt="" className="size-10" />
                     <img src="/Link (2).png" alt="" className="size-10" />
@@ -42,7 +42,7 @@ function Footer() {
                     <img src="/Vector (7).svg" alt="" />
                 </button>
                 <img src="/etebar.png" alt="" className="w-13 relative right-75" />
-                <p className="relative left-65 text-[#A1A1A1] font-medium text-[15px]">تمام حقوق این سایت متعلق به خانه قهوه چالوس میباشد</p>
+                <p className="relative left-65 max-sm:left-0 max-sm:w-60 max-sm:text-center text-[#A1A1A1] font-medium text-[15px]">تمام حقوق این سایت متعلق به خانه قهوه چالوس میباشد</p>
             </div>
         </div>
     )

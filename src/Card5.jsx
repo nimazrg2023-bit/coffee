@@ -27,17 +27,22 @@ function Card3() {
     const btnhandler = (item) => {
         setCategory(item.value)
     }
+    const filtered = Categoryy.filter(item => item.id > 2)
     return (
-        <div className="flex flex-col bg-[#E2DFD3] w-full h-160 relative top-80  items-center gap-3">
+        <div className="flex flex-col bg-[#E2DFD3] w-full h-160 relative top-80 max-sm:h-240  items-center gap-3">
             <img src="/Group 2.svg" alt="" className="size-15 mt-5 " />
             <p className="font-semibold text-4xl text-[#4F2C19]">تخفیف دارها</p>
             <div className="flex w-45/100 justify-between">
                 {Categoryy.map((item, index) => (
-                    <button onClick={() => btnhandler(item)} key={index} className={`text-[#333333B2] font-semibold text-lg ${Category === item.value ? "border-b-2 border-[#B0A27B] text-black " : "border-none"}`}>{item.name}</button>
+                    <button onClick={() => btnhandler(item)} key={index} className={`text-[#333333B2] max-sm:hidden font-semibold text-lg ${Category === item.value ? "border-b-2 border-[#B0A27B] text-black " : "border-none"}`}>{item.name}</button>
                 ))}
+                {filtered.map((item, index) => (
+                    <button onClick={() => btnhandler(item)} key={index} className={`text-[#333333B2] hidden max-sm:flex font-semibold text-lg ${Category === item.value ? "border-b-2 border-[#B0A27B] text-black " : "border-none"}`}>{item.name}</button>
+                ))}
+
             </div>
 
-            <div className="flex w-9/10 gap-6 relative top-5">
+            <div className="flex w-9/10 max-sm:w-[70%] gap-6 relative top-5 max-sm:grid max-sm:grid-cols-2 max-sm:justify-items-center">
                 {filteredProduct.map((item, index) => (
                     <div className="flex flex-col justify-center items-center gap-3" key={index}>
                         <img src={item.img} alt="" className="w-70 rounded-[5px]" />
@@ -46,7 +51,7 @@ function Card3() {
                             <p className="font-bold text-[#B0A27B] ">{item.newprice}</p>
                             <p className="font-black text-[#BBBBBB]">{item.price}</p>
                         </div>
-                        <button className="bg-[#7F6051] rounded-3xl font-medium text-[#FFFFFF] text-[12px] p-2 w-5/11 flex justify-center items-center">افزودن به سبد خرید</button>
+                        <button className="bg-[#7F6051] rounded-3xl font-medium text-[#FFFFFF] text-[12px] p-2 w-5/11 max-sm:w-7/11 flex justify-center items-center">افزودن به سبد خرید</button>
                     </div>
                 ))}
             </div>
